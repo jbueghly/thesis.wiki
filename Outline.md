@@ -15,7 +15,7 @@
 # Overview of Analysis Strategy
 **Emphasize differences with respect to Run 1 and 2016 analyses throughout** 
 
-**Roughly three pages**
+**Roughly 3 pages**
 
 * Intro paragraph (1/3 page)
 
