@@ -14,18 +14,19 @@
 
 # Overview of Analysis Strategy
 **Emphasize differences with respect to Run 1 and 2016 analyses throughout** 
+**Roughly three pages**
 
-* Intro paragraph
+* Intro paragraph (1/3 page)
 
-* Datasets and Simulation paragraph
+* Datasets and Simulation paragraph (1/3 page)
 
-* Basic Selection paragraph
+* Basic Selection paragraph (1/2 page)
 
-* Advanced Selection (MVA) & Categorization paragraph
+* Advanced Selection (MVA) & Categorization paragraph (1 page)
 
-* Uncertainty paragraph
+* Uncertainty paragraph (1/3 page)
 
-* Stats & Results paragraph
+* Stats & Results paragraph (1/2 page) 
 
 # Data and Simulation
 
