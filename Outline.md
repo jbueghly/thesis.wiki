@@ -33,6 +33,28 @@
 
 # Object and Event Selection 
 
+**Roughly X pages**
+
+* Triggers and trigger SFs
+
+* Muon ID, correction, SFs
+
+* Electron ID, correction, SFSs
+
+* Photon ID, correction, SFs
+
+* Jet selection, correction, SFs
+
+* Primary vertex
+
+* Lepton, photon cuts
+
+* Z and Higgs tagging
+
+* FSR photon recovery for muon channel
+
+* Kinematic Fit
+
 # Event Categorization 
 
 # Signal and Background Modeling 
