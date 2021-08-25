@@ -45,6 +45,8 @@
 
 * Jet selection, correction, SFs
 
+* Separate corrections paragraph?
+
 * Primary vertex
 
 * Lepton, photon cuts
