@@ -57,6 +57,8 @@
 
 * Kinematic Fit
 
+* Basic kinematic plots after kinematic fit
+
 # Event Categorization 
 
 # Signal and Background Modeling 
