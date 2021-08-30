@@ -61,6 +61,18 @@
 
 # Event Categorization 
 
+* Overview of Old vs. New Approach
+
+* Kinematic BDT 
+
+* Dijet BDT 
+
+* Category Determination 
+
+* Investigation of Boosted Tag
+
+* Improvement 
+
 # Signal and Background Modeling 
 
 # Systematic Uncertainties
